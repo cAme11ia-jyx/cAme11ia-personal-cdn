@@ -3,8 +3,8 @@
 本仓库只放个性化版的更新清单与安装包，供 App 内「检查更新」匿名下载。
 源码与备份在私有仓库 `cAme11ia-private01`。
 
-- `personal.json` —— 个性化版更新清单，v1.6.4 / versionCode 76
-- `yike-personal.apk` —— 对应安装包，size 301728，sha256 `ca97ce80625dd9e640e71552f7bbd0f21fb3a866aa8af95977151ef51bea1259`
+- `personal.json` —— 个性化版更新清单，v1.6.4 / versionCode 78
+- `yike-personal.apk` —— 对应安装包，size 301728，sha256 `ff8be46a38a30ab08a1b2227c732cd8d73a1b720ddf7374bbe169a838c1b53b4`
 
 ## 为什么公开
 
