@@ -1,10 +1,10 @@
 {
-  "versionCode": 74,
+  "versionCode": 75,
   "versionName": "1.6.3",
   "channel": "personal",
   "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/refs/heads/main/yike-personal.apk",
   "size": 301728,
-  "sha256": "97b79a0144276ca52f6588c06fcbc0556bcf732662c7b21822fc09deb8192fc1",
-  "notes": "1. 天气功能整体下线：顶部那条天气、换城市弹层、境外天气请求全部移除\n2. App 体积回到 295KB，也不再有任何天气相关的网络访问",
-  "publishedAt": "2026-11-18 16:26"
+  "sha256": "9edc976aaf798ad6b51d45a611e545c3696ba9f4272b12ecd1583d416189f355",
+  "notes": "1. 修「教务有可评价项目、明明登录了却提示网络不通」：教务会话失效时返回的是 401 JSON，App 现在能正确识别为掉登录并自动弹重登，不再当成断网或没有数据\n2. 评价列表取不到数据时如实报错，不再静默显示「没有可评价项目」\n3. 问卷取不到时给出准确原因（超时/参数缺失/被拒），错误页可一键「改用教务网页评价」\n4. 成绩、考试的后台自动刷新失败不再弹「网络不通」提示，只有手动刷新才提醒",
+  "publishedAt": "2026-12-01 22:32"
 }
