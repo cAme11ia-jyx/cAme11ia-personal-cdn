@@ -1,10 +1,10 @@
 {
-  "versionCode": 78,
+  "versionCode": 80,
   "versionName": "1.6.4",
   "channel": "personal",
   "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/refs/heads/main/yike-personal.apk",
   "size": 301728,
-  "sha256": "ff8be46a38a30ab08a1b2227c732cd8d73a1b720ddf7374bbe169a838c1b53b4",
-  "notes": "1. 修「填写页面能打开、提交却一直失败」：问卷页自己是靠外层框架的 entss.post 发提交请求的，App 单独打开这一页时这个对象不存在，提交必然报错。现在 App 会补一个等价实现（用页面自带的 jQuery 发同一个请求），提交能正常走到教务\n2. 提交结果兼容教务返回对象/JSON 字符串两种形式，不再误判成失败\n3. 隐形提交窗口补上 Referer、修正 Cookie 路径、模拟真实点击（教务有反爬计数），并放宽到 30 秒\n4. 失败时直接显示教务的原话，不再只有一句「提交失败」",
-  "publishedAt": "2026-12-01 22:50"
+  "sha256": "cd6e3850cd740e40104ec766ee6b2cc5f122aca718bf5f3312d55976160f1c34",
+  "notes": "1. 修「评价页能打开、提交必失败」的真正病根：问卷页其实只是一段片段 HTML，它自己不带 jQuery，也不带外层框架的 entss 对象——App 单独打开时连 $ 都不存在，页面收尾的 successCall 一执行就崩。现在 App 先用页面自带的 jQuery 拼一个正常的宿主页再加载这段片段，让页面脚本能照常跑完\n2. 反爬参数（每次刷新都换花样的 g+hex 串）不再尝试在 App 里复刻，改由页面自己的脚本计算，提交不再随机失败\n3. 提交窗口补齐 Referer、Cookie 路径与真实点击流程，超时放宽到 60 秒\n4. 失败时直接显示教务返回的原话，方便判断是哪一层的问题",
+  "publishedAt": "2026-12-01 23:12"
 }
