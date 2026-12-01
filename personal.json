@@ -1,10 +1,10 @@
 {
-  "versionCode": 75,
-  "versionName": "1.6.3",
+  "versionCode": 76,
+  "versionName": "1.6.4",
   "channel": "personal",
   "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/refs/heads/main/yike-personal.apk",
   "size": 301728,
-  "sha256": "9edc976aaf798ad6b51d45a611e545c3696ba9f4272b12ecd1583d416189f355",
-  "notes": "1. 修「教务有可评价项目、明明登录了却提示网络不通」：教务会话失效时返回的是 401 JSON，App 现在能正确识别为掉登录并自动弹重登，不再当成断网或没有数据\n2. 评价列表取不到数据时如实报错，不再静默显示「没有可评价项目」\n3. 问卷取不到时给出准确原因（超时/参数缺失/被拒），错误页可一键「改用教务网页评价」\n4. 成绩、考试的后台自动刷新失败不再弹「网络不通」提示，只有手动刷新才提醒",
-  "publishedAt": "2026-12-01 22:32"
+  "sha256": "ca97ce80625dd9e640e71552f7bbd0f21fb3a866aa8af95977151ef51bea1259",
+  "notes": "1. 修「点开结课评价弹 HTTP 500 / 提示还没到评价时间」：根因是评价列表没把「教学环节编号」传给 App，请求问卷时这个参数为空，教务直接报错。现在会正确带上，问卷能正常打开\n2. 真缺参数时改为明确提示「请下拉刷新评价列表」，不再假装是断网或没开放\n3. 评价缓存版本升到 3，旧的列表缓存自动作废",
+  "publishedAt": "2026-12-01 22:40"
 }
