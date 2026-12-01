@@ -2,9 +2,9 @@
   "versionCode": 83,
   "versionName": "1.6.4",
   "channel": "personal",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/refs/heads/main/yike-personal.apk",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=83",
   "size": 309920,
   "sha256": "d995b5cfeb97f1f595b1255f7fec03d73875eae2f7be7502620dfad3201551eb",
   "notes": "1. 修「批量评价跑一半就停」：以前连续 3 条失败就整体停下，而个别课教务压根不给问卷（HTTP 500/空内容）也会被算进去，几条这样的课就能把后面几十条全噎死。现在把失败分三类——本课自己不行就跳过继续；超时/网络这类先自动重试一次；只有连续 5 条真抖动才停\n2. 每条失败会自动重试一次（重新取问卷再提交），偶发抖动不再算失败\n3. 批量期间屏幕保持常亮：熄屏后 WebView 里的定时器会被系统挂起，表现就是从某条开始成片超时\n4. 每次提交换一个干净的离屏 WebView 并加序列号校验：上一条超时后迟到的结果不会再算到下一条头上（这是以前连锁失败的根源之一），超时从 30 秒放宽到 45 秒\n5. 每条之间间隔从 0.4 秒放宽到 0.9 秒，失败后自动退避，不给教务当压力测试\n6. 「在一节课程中累计播放视频时间是否超过20分钟」这类判断题一律填「否」（单条表单与一键评价都生效）\n7. 结束页的失败清单可以滚动，失败的课与原因一次看全",
-  "publishedAt": "2026-12-01 23:53"
+  "publishedAt": "2026-12-01 23:59"
 }
