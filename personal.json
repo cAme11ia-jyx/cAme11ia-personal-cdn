@@ -1,10 +1,10 @@
 {
-  "versionCode": 85,
+  "versionCode": 86,
   "versionName": "1.6.4",
   "channel": "personal",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=85",
-  "size": 326508,
-  "sha256": "837cef7f3b8c51918fe497a916899fd98086f7a96bba4e35492318fd6d1447d9",
-  "notes": "重做了上课提醒的界面，之前那一版太像设置表单\n\n1. 顶部改成「铃铛图标 + 标题 + 开关」一行：开关就在手边，一眼看清是开是关，副标题直接写「课前 30 分钟 · 关掉 App 也会响」\n2. 提前多久不再用下拉框：六个选项平铺成两行，点哪个当场生效，不用再弹一层选单\n3. 下面换成一张提醒预览卡：大字写下次提醒的时刻（今天 / 明天 / 后天），小字写「几点上课 · 课程 · 教室 · 老师」，底部分隔线下面标「已排几条」和通知状态\n4. 关着的时候卡片改为说明怎么开启，不再显示一堆灰掉的假信息\n5. 通知权限没开时，弹层里会多一条橙色提示条，点一下直接申请权限\n6. 底部只留「发一条测试」和「完成」两个按钮，主次分明",
-  "publishedAt": "2026-12-06 23:46"
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=86",
+  "size": 343401,
+  "sha256": "4be1d21937ad733df62ebc37da04c038326ff28d37ecb47e33cb3cef0d903dec",
+  "notes": "1. 新增桌面小组件：4×2 看今日课程与下一节，4×1 单行显示下一节\n2. 桌面卡片随改课自动更新，跨上课/下课/零点自动切换，重启后仍准确\n3. 示例课表不再显示到桌面（未导入时提示去 App 同步）\n4. 修复个性化版上课提醒到点不响（接收器类名解析到了不存在的包）",
+  "publishedAt": "2026-12-07 00:02"
 }
