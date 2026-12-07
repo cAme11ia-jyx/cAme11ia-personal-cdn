@@ -1,10 +1,10 @@
 {
-  "versionCode": 86,
+  "versionCode": 87,
   "versionName": "1.6.4",
   "channel": "personal",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=86",
-  "size": 343401,
-  "sha256": "4be1d21937ad733df62ebc37da04c038326ff28d37ecb47e33cb3cef0d903dec",
-  "notes": "1. 新增桌面小组件：4×2 看今日课程与下一节，4×1 单行显示下一节\n2. 桌面卡片随改课自动更新，跨上课/下课/零点自动切换，重启后仍准确\n3. 示例课表不再显示到桌面（未导入时提示去 App 同步）\n4. 修复个性化版上课提醒到点不响（接收器类名解析到了不存在的包）",
-  "publishedAt": "2026-12-07 00:02"
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=87",
+  "size": 318243,
+  "sha256": "44d68b0a6b008ea77f3a8afba6c42c32243c4fcd869f8514d522fe6a5e9dbf89",
+  "notes": "1. 移除上课提醒：不再申请通知/精确闹钟/开机自启权限，也不再有课前通知\n2. 移除桌面小组件：4×2 与 4×1 卡片一并下线\n3. 「我的」页去掉「提醒」「桌面」两组入口，界面更干净\n4. 权限只剩联网与安装更新，安装包体积减约 25 KB",
+  "publishedAt": "2026-12-07 12:38"
 }
