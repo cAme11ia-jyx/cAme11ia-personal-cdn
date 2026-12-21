@@ -1,10 +1,10 @@
 {
-  "versionCode": 93,
-  "versionName": "1.0.6",
+  "versionCode": 94,
+  "versionName": "1.0.7",
   "channel": "personal",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=93",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=94",
   "size": 6742220,
-  "sha256": "d0b2d0e25f826b837572887db20598a264541d65f5ce242923ffc29e0ac6a78d",
-  "notes": "1. 升级为体验版 1.0.6（原生 Compose 重写，界面配色更简洁）\n2. 去掉 App 内「原生版」字样；应用名改为「大医精诚·体验版」\n3. 修复「近期」课程卡片错位、考试/评价按学期折叠等\n4. 升级后若本地数据未沿用，请重新登录教务并同步课表",
-  "publishedAt": "2026-12-21 15:10"
+  "sha256": "379a66434abf655478d9131eaca3abb17707e47c818a550e0b58a2f9d3e19158",
+  "notes": "1. 升级为体验版 1.0.7（原生 Compose，界面配色简洁）\n2. 应用图标底色改为与正式版一致的校徽绿\n3. 去掉 App 内「原生版」字样；应用名「大医精诚·体验版」\n4. 升级后若本地数据未沿用，请重新登录教务并同步课表",
+  "publishedAt": "2026-12-21 15:36"
 }
