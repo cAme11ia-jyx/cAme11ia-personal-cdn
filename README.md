@@ -1,24 +1,15 @@
-# 大医精诚 · 个性化版更新源（公开分发）
+# 大医精诚 · 体验版更新源（旧个性化版迁移通道，公开分发）
 
-本仓库只放个性化版的更新清单与安装包，供 App 内「检查更新」匿名下载。
-源码与备份在私有仓库 `cAme11ia-private01`。
+本仓库是旧 WebView 个性化版内置的更新清单地址，现保留用于让已安装的旧个性化版在 App 内「检查更新」后直接覆盖升级到原生体验版。
+新体验版后续更新走主仓库 cAme11ia-jyx/cAme11ia--app 的 experience.json。
 
-- `personal.json` —— 个性化版更新清单，v1.6.4 / versionCode 87
-- `yike-personal.apk` —— 对应安装包，size 318243，sha256 `44d68b0a6b008ea77f3a8afba6c42c32243c4fcd869f8514d522fe6a5e9dbf89`
+- personal.json —— 旧版更新清单，指向体验版 1.0.6 / versionCode 93
+- yike-personal.apk —— 对应的体验版安装包，size 6742220，sha256 d0b2d0e25f826b837572887db20598a264541d65f5ce242923ffc29e0ac6a78d
 
 ## 为什么公开
 
-App 的更新器是匿名 HTTPS GET，不带令牌；私有仓库的 raw 链接会返回 404，
-免费账户的私有仓库也不支持 GitHub Pages。因此分发仓必须公开。
-清单里只有版本号、哈希与更新说明，**没有网盘提取码等敏感信息**。
+App 的更新器是匿名 HTTPS GET，不带令牌；清单里只有版本号、哈希与更新说明，没有网盘提取码等敏感信息。
 
 ## 维护
 
-发个性化版新包：
-
-1. `./android/build.sh --personal`（versionCode 自动 +1）；
-2. `python3 tools/release_personal.py --apk android/大医精诚-个性版.apk --notes "..."`；
-3. 先把新 APK 覆盖到本仓库的 `yike-personal.apk`；
-4. 再把生成的 `personal.json` 覆盖上来（先包后清单）。
-
-App 下载后会用清单里的 `sha256` 校验，两个文件必须同时更新。
+首次迁移完成后旧个性化版会安装新体验版（包名仍为 app.yike.timetable.personal），之后由体验版读取主仓库 experience.json 更新。
