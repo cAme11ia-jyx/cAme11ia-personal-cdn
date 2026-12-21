@@ -38,7 +38,7 @@
 
 ## 当前体验内容
 
-相对正式版 v1.0.6，体验版 v1.1.1 主要包含：
+对对正式版 v1.0.6，体验版 v1.1.1 主要包含：
 
 - **「我的」页面 UI/UX 优化**：统一 16dp 圆角卡片、16dp 内边距、12dp 卡片间距与 16dp 页面边距
 - **教务账号卡片重排**：状态徽章、学号、同步信息独立成行，退出收至右上角；「立即同步课表」主按钮与「重新登录」描边按钮等宽等高
@@ -54,7 +54,7 @@
 - 只读取你自己的教务数据，不修改成绩、不代抢课
 - 不收集、不上传任何个人信息
 
-## 相关仓库
+## 对关仓库
 
 - **正式版仓库**：[cAme11ia-jyx/dayi-jingcheng](https://github.com/cAme11ia-jyx/dayi-jingcheng)
 - **体验版仓库**（本仓库）：[cAme11ia-jyx/dayi-jingcheng-experience](https://github.com/cAme11ia-jyx/dayi-jingcheng-experience)
