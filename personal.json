@@ -1,10 +1,10 @@
 {
-  "versionCode": 96,
-  "versionName": "1.0.9",
+  "versionCode": 97,
+  "versionName": "1.1.0",
   "channel": "personal",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia-personal-cdn/main/yike-personal.apk?v=96",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng-experience/main/yike-personal.apk?v=97",
   "size": 6758604,
-  "sha256": "5a8fea1ba237223d906e2e622844769d903916d35c57a1dffcb3193d280d3276",
-  "notes": "1. 修复体验版检测不到新更新的问题：忽略旧版遗留的自定义更新源，固定读取新通道清单并支持镜像回退\n2. 优化「我的」页面 UI/UX，紧凑卡片布局与分段式外观设置",
-  "publishedAt": "2026-12-21 16:11"
+  "sha256": "dbd68ebc94c906886d5e76cf04d3e4055f1364996bbb2d095380fd4547a289b1",
+  "notes": "1. 旧个性化版升级入口：将旧 WebView 个性化版直接升级到体验版 1.1.0（后续更新源为 dayi-jingcheng-experience/experience.json）\n2. 含我的页面 UI/UX 优化与更新检测修复",
+  "publishedAt": "2026-12-21 16:19"
 }
